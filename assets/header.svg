@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="DanteKT — Building RoseLauncher">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10131d"/><stop offset="1" stop-color="#221525"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#f472b6" stop-opacity=".22"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+<linearGradient id="accent"><stop stop-color="#f9a8d4"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+<ellipse cx="970" cy="155" rx="330" ry="250" fill="url(#glow)"/>
+<rect x="42" y="43" width="4" height="234" rx="2" fill="url(#accent)"/>
+<text x="76" y="81" fill="#f9a8d4" font-family="Arial,sans-serif" font-size="13" letter-spacing="5">ANDROID / MINECRAFT BEDROCK</text>
+<text x="72" y="173" fill="#faf5ff" font-family="Arial,sans-serif" font-size="78" font-weight="700" letter-spacing="-3">DanteKT<tspan fill="#f472b6">.</tspan></text>
+<text x="77" y="217" fill="#b7adca" font-family="Arial,sans-serif" font-size="23">Building RoseLauncher</text>
+<circle cx="82" cy="257" r="4" fill="#f472b6"/>
+<text x="97" y="262" fill="#817990" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">CODE. CREATE. REFINE.</text>
+<g transform="translate(970 156)" fill="none" stroke="url(#accent)">
+<circle r="107" stroke-opacity=".14"/><circle r="78" stroke-opacity=".22"/>
+<rect x="-55" y="-55" width="110" height="110" rx="28" transform="rotate(45)" stroke-width="2" stroke-opacity=".7"/>
+<path d="M-25-16L-42 0L-25 16M25-16L42 0L25 16M9-28L-9 28" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="319" rx="24" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+</svg>
